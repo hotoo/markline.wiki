@@ -1,5 +1,6 @@
+## Convent cheeaun/life data to markline
 
-## Convent cheeaun/life data to markline in vim
+in vim:
 
 ```viml
 :%s/\(\d\{1,2\}\)\/\(\d\{1,2\}\)\/\(\d\{4\}\)/\3\/\2\/\1/g
