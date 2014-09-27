@@ -1,4 +1,4 @@
-## Convent cheeaun/life data to markline
+## Convent cheeaun/life data for markline
 
 via sed:
 
