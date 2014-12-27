@@ -23,3 +23,4 @@ via vim:
 * [What is a Gantt chart?](http://www.gantt.com/)
 * [Creating Gantt Charts](http://www.gantt.com/creating-gantt-charts.htm)
 * [Gantt chart - wikipedia](http://en.wikipedia.org/wiki/Gantt_chart)
+* [thegrubbsian/jquery.ganttView](https://github.com/thegrubbsian/jquery.ganttView)
