@@ -23,4 +23,10 @@ via vim:
 * [What is a Gantt chart?](http://www.gantt.com/)
 * [Creating Gantt Charts](http://www.gantt.com/creating-gantt-charts.htm)
 * [Gantt chart - wikipedia](http://en.wikipedia.org/wiki/Gantt_chart)
+* [Gantt Chart Specification Sheet](http://docs.fusioncharts.com/flex/charts/Contents/ChartSS/GanttXML.html)
+* [How to Read A Gantt Chart](http://www.stdtime.com/blog/howtoarticles/read-gantt-chart.htm)
+
+### Gantt Chart Tools
+
+* [dhtmlxGantt](http://dhtmlx.com/docs/products/dhtmlxGantt/)
 * [thegrubbsian/jquery.ganttView](https://github.com/thegrubbsian/jquery.ganttView)
