@@ -30,3 +30,5 @@ via vim:
 
 * [dhtmlxGantt](http://dhtmlx.com/docs/products/dhtmlxGantt/)
 * [thegrubbsian/jquery.ganttView](https://github.com/thegrubbsian/jquery.ganttView)
+* [Instagantt](http://www.instagantt.com/)
+* http://www.longboo.com/ - ExtJS 干特图
