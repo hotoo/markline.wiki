@@ -32,3 +32,8 @@ via vim:
 * [thegrubbsian/jquery.ganttView](https://github.com/thegrubbsian/jquery.ganttView)
 * [Instagantt](http://www.instagantt.com/)
 * http://www.longboo.com/ - ExtJS 干特图
+
+## Reference
+
+* [sbstjn/timesheet.js](https://github.com/sbstjn/timesheet.js)
+* [cheeaun/life](https://github.com/cheeaun/life)
