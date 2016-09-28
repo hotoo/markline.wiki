@@ -33,6 +33,11 @@ via vim:
 * [Instagantt](http://www.instagantt.com/)
 * http://www.longboo.com/ - ExtJS 干特图
 
+## Users
+
+- [hotoo/life](https://github.com/hotoo/life)
+- [hotoo/samoyed](https://github.com/hotoo/samoyed)
+
 ## Reference
 
 * [sbstjn/timesheet.js](https://github.com/sbstjn/timesheet.js)
